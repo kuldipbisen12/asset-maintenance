@@ -1,0 +1,1 @@
+package com.example.maintenance.dto; import com.example.maintenance.domain.*; import java.time.Instant; public record TaskResponse(String taskCode,String title,String description,Priority priority,TaskStatus status,String reporter,String assignee,Instant createdAt) { }

@@ -1,0 +1,6 @@
+package com.example.maintenance.domain;
+
+public enum TaskStatus {
+	CREATED, UNDER_REVIEW, ASSIGNED, IN_PROGRESS, MATERIAL_REQUESTED, MATERIAL_APPROVED, MATERIAL_REJECTED, COMPLETED,
+	VERIFIED
+}
